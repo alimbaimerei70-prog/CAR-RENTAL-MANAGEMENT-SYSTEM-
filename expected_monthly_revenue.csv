@@ -1,0 +1,6 @@
+month,expected_collected_kzt,provenance
+2025-01,23238000,Calculated from deterministic seed formulas
+2025-02,11364000,Calculated from deterministic seed formulas
+2025-03,22668000,Calculated from deterministic seed formulas
+2025-04,11829000,Calculated from deterministic seed formulas
+2025-05,7575000,Calculated from deterministic seed formulas

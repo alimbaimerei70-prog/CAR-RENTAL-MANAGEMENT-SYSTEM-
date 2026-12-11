@@ -1,0 +1,2888 @@
+{
+  "queries/01_basic_queries.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "car_id",
+        "plate_number",
+        "status",
+        "mileage_km"
+      ],
+      "rows": [
+        {
+          "car_id": 1,
+          "plate_number": "001ABC01",
+          "status": "available",
+          "mileage_km": 10850
+        },
+        {
+          "car_id": 2,
+          "plate_number": "002ABC02",
+          "status": "available",
+          "mileage_km": 11700
+        },
+        {
+          "car_id": 3,
+          "plate_number": "003ABC03",
+          "status": "available",
+          "mileage_km": 12550
+        },
+        {
+          "car_id": 4,
+          "plate_number": "004ABC04",
+          "status": "available",
+          "mileage_km": 13400
+        },
+        {
+          "car_id": 5,
+          "plate_number": "005ABC05",
+          "status": "available",
+          "mileage_km": 14250
+        },
+        {
+          "car_id": 6,
+          "plate_number": "006ABC06",
+          "status": "available",
+          "mileage_km": 15100
+        },
+        {
+          "car_id": 7,
+          "plate_number": "007ABC07",
+          "status": "available",
+          "mileage_km": 15950
+        },
+        {
+          "car_id": 8,
+          "plate_number": "008ABC08",
+          "status": "available",
+          "mileage_km": 16800
+        },
+        {
+          "car_id": 9,
+          "plate_number": "009ABC09",
+          "status": "available",
+          "mileage_km": 17650
+        },
+        {
+          "car_id": 10,
+          "plate_number": "010ABC10",
+          "status": "available",
+          "mileage_km": 18500
+        },
+        {
+          "car_id": 11,
+          "plate_number": "011ABC11",
+          "status": "available",
+          "mileage_km": 19350
+        },
+        {
+          "car_id": 12,
+          "plate_number": "012ABC12",
+          "status": "available",
+          "mileage_km": 20200
+        },
+        {
+          "car_id": 13,
+          "plate_number": "013ABC01",
+          "status": "available",
+          "mileage_km": 21050
+        },
+        {
+          "car_id": 14,
+          "plate_number": "014ABC02",
+          "status": "available",
+          "mileage_km": 21900
+        },
+        {
+          "car_id": 15,
+          "plate_number": "015ABC03",
+          "status": "available",
+          "mileage_km": 22750
+        },
+        {
+          "car_id": 16,
+          "plate_number": "016ABC04",
+          "status": "available",
+          "mileage_km": 23600
+        },
+        {
+          "car_id": 17,
+          "plate_number": "017ABC05",
+          "status": "available",
+          "mileage_km": 24450
+        },
+        {
+          "car_id": 18,
+          "plate_number": "018ABC06",
+          "status": "available",
+          "mileage_km": 25300
+        },
+        {
+          "car_id": 19,
+          "plate_number": "019ABC07",
+          "status": "available",
+          "mileage_km": 26150
+        },
+        {
+          "car_id": 20,
+          "plate_number": "020ABC08",
+          "status": "available",
+          "mileage_km": 27000
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "city"
+      ],
+      "rows": [
+        {
+          "city": "Aktau"
+        },
+        {
+          "city": "Aktobe"
+        },
+        {
+          "city": "Almaty"
+        },
+        {
+          "city": "Astana"
+        },
+        {
+          "city": "Atyrau"
+        },
+        {
+          "city": "Karaganda"
+        },
+        {
+          "city": "Kostanay"
+        },
+        {
+          "city": "Kyzylorda"
+        },
+        {
+          "city": "Oskemen"
+        },
+        {
+          "city": "Pavlodar"
+        },
+        {
+          "city": "Shymkent"
+        },
+        {
+          "city": "Taraz"
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "rental_id",
+        "customer_id",
+        "car_id",
+        "start_at",
+        "end_at"
+      ],
+      "rows": [
+        {
+          "rental_id": 519,
+          "customer_id": 159,
+          "car_id": 15,
+          "start_at": "2025-05-23T04:00:00.000Z",
+          "end_at": "2025-05-30T04:00:00.000Z"
+        },
+        {
+          "rental_id": 508,
+          "customer_id": 148,
+          "car_id": 4,
+          "start_at": "2025-05-24T04:00:00.000Z",
+          "end_at": "2025-05-30T04:00:00.000Z"
+        },
+        {
+          "rental_id": 514,
+          "customer_id": 154,
+          "car_id": 10,
+          "start_at": "2025-05-22T04:00:00.000Z",
+          "end_at": "2025-05-29T04:00:00.000Z"
+        },
+        {
+          "rental_id": 512,
+          "customer_id": 152,
+          "car_id": 8,
+          "start_at": "2025-05-24T04:00:00.000Z",
+          "end_at": "2025-05-29T04:00:00.000Z"
+        },
+        {
+          "rental_id": 509,
+          "customer_id": 149,
+          "car_id": 5,
+          "start_at": "2025-05-21T04:00:00.000Z",
+          "end_at": "2025-05-28T04:00:00.000Z"
+        },
+        {
+          "rental_id": 516,
+          "customer_id": 156,
+          "car_id": 12,
+          "start_at": "2025-05-24T04:00:00.000Z",
+          "end_at": "2025-05-28T04:00:00.000Z"
+        },
+        {
+          "rental_id": 507,
+          "customer_id": 147,
+          "car_id": 3,
+          "start_at": "2025-05-23T04:00:00.000Z",
+          "end_at": "2025-05-28T04:00:00.000Z"
+        },
+        {
+          "rental_id": 518,
+          "customer_id": 158,
+          "car_id": 14,
+          "start_at": "2025-05-22T04:00:00.000Z",
+          "end_at": "2025-05-28T04:00:00.000Z"
+        },
+        {
+          "rental_id": 513,
+          "customer_id": 153,
+          "car_id": 9,
+          "start_at": "2025-05-21T04:00:00.000Z",
+          "end_at": "2025-05-27T04:00:00.000Z"
+        },
+        {
+          "rental_id": 511,
+          "customer_id": 151,
+          "car_id": 7,
+          "start_at": "2025-05-23T04:00:00.000Z",
+          "end_at": "2025-05-27T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "method"
+      ],
+      "rows": [
+        {
+          "method": "card"
+        },
+        {
+          "method": "cash"
+        },
+        {
+          "method": "transfer"
+        }
+      ]
+    }
+  ],
+  "queries/02_filtering.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "car_id",
+        "plate_number",
+        "mileage_km"
+      ],
+      "rows": [
+        {
+          "car_id": 1,
+          "plate_number": "001ABC01",
+          "mileage_km": 10850
+        },
+        {
+          "car_id": 13,
+          "plate_number": "013ABC01",
+          "mileage_km": 21050
+        },
+        {
+          "car_id": 25,
+          "plate_number": "025ABC01",
+          "mileage_km": 31250
+        },
+        {
+          "car_id": 37,
+          "plate_number": "037ABC01",
+          "mileage_km": 41450
+        },
+        {
+          "car_id": 49,
+          "plate_number": "049ABC01",
+          "mileage_km": 51650
+        },
+        {
+          "car_id": 61,
+          "plate_number": "061ABC01",
+          "mileage_km": 61850
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "customer_id",
+        "full_name",
+        "city"
+      ],
+      "rows": [
+        {
+          "customer_id": 1,
+          "full_name": "Aigerim Sadykov 1",
+          "city": "Almaty"
+        },
+        {
+          "customer_id": 2,
+          "full_name": "Dias Sadykov 2",
+          "city": "Astana"
+        },
+        {
+          "customer_id": 5,
+          "full_name": "Nursultan Sadykov 5",
+          "city": "Aktobe"
+        },
+        {
+          "customer_id": 6,
+          "full_name": "Dana Sadykov 6",
+          "city": "Atyrau"
+        },
+        {
+          "customer_id": 12,
+          "full_name": "Dias Bekov 12",
+          "city": "Aktau"
+        },
+        {
+          "customer_id": 13,
+          "full_name": "Merei Bekov 13",
+          "city": "Almaty"
+        },
+        {
+          "customer_id": 14,
+          "full_name": "Aruzhan Bekov 14",
+          "city": "Astana"
+        },
+        {
+          "customer_id": 17,
+          "full_name": "Alikhan Bekov 17",
+          "city": "Aktobe"
+        },
+        {
+          "customer_id": 18,
+          "full_name": "Madina Bekov 18",
+          "city": "Atyrau"
+        },
+        {
+          "customer_id": 24,
+          "full_name": "Aruzhan Tulegenov 24",
+          "city": "Aktau"
+        },
+        {
+          "customer_id": 25,
+          "full_name": "Nursultan Tulegenov 25",
+          "city": "Almaty"
+        },
+        {
+          "customer_id": 26,
+          "full_name": "Dana Tulegenov 26",
+          "city": "Astana"
+        },
+        {
+          "customer_id": 29,
+          "full_name": "Erlan Tulegenov 29",
+          "city": "Aktobe"
+        },
+        {
+          "customer_id": 30,
+          "full_name": "Asel Tulegenov 30",
+          "city": "Atyrau"
+        },
+        {
+          "customer_id": 36,
+          "full_name": "Dana Ibrayeva 36",
+          "city": "Aktau"
+        },
+        {
+          "customer_id": 37,
+          "full_name": "Alikhan Ibrayeva 37",
+          "city": "Almaty"
+        },
+        {
+          "customer_id": 38,
+          "full_name": "Madina Ibrayeva 38",
+          "city": "Astana"
+        },
+        {
+          "customer_id": 41,
+          "full_name": "Aigerim Nurpeisov 41",
+          "city": "Aktobe"
+        },
+        {
+          "customer_id": 42,
+          "full_name": "Dias Nurpeisov 42",
+          "city": "Atyrau"
+        },
+        {
+          "customer_id": 48,
+          "full_name": "Madina Nurpeisov 48",
+          "city": "Aktau"
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "rental_id",
+        "start_at",
+        "end_at",
+        "status"
+      ],
+      "rows": [
+        {
+          "rental_id": 273,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-08T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 221,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-06T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 257,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-07T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 269,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-09T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 253,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-08T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 285,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-05T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 237,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-07T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 249,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-09T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 261,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-06T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 265,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-05T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 241,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-06T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 229,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-09T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 277,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-07T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 281,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-06T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 217,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-07T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 233,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-08T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 225,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-05T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 245,
+          "start_at": "2025-03-02T04:00:00.000Z",
+          "end_at": "2025-03-05T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 218,
+          "start_at": "2025-03-03T04:00:00.000Z",
+          "end_at": "2025-03-09T04:00:00.000Z",
+          "status": "completed"
+        },
+        {
+          "rental_id": 230,
+          "start_at": "2025-03-03T04:00:00.000Z",
+          "end_at": "2025-03-06T04:00:00.000Z",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "model_id",
+        "model_name"
+      ],
+      "rows": [
+        {
+          "model_id": 1,
+          "model_name": "Corolla"
+        },
+        {
+          "model_id": 2,
+          "model_name": "Camry"
+        },
+        {
+          "model_id": 8,
+          "model_name": "Cerato"
+        },
+        {
+          "model_id": 10,
+          "model_name": "Cobalt"
+        },
+        {
+          "model_id": 27,
+          "model_name": "C200"
+        },
+        {
+          "model_id": 30,
+          "model_name": "CS35"
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "fields": [
+        "payment_id",
+        "rental_id",
+        "amount_kzt"
+      ],
+      "rows": [
+        {
+          "payment_id": 459,
+          "rental_id": 499,
+          "amount_kzt": "275500.00"
+        },
+        {
+          "payment_id": 436,
+          "rental_id": 489,
+          "amount_kzt": "275500.00"
+        },
+        {
+          "payment_id": 199,
+          "rental_id": 498,
+          "amount_kzt": "218500.00"
+        },
+        {
+          "payment_id": 209,
+          "rental_id": 488,
+          "amount_kzt": "218500.00"
+        },
+        {
+          "payment_id": 268,
+          "rental_id": 491,
+          "amount_kzt": "182500.00"
+        },
+        {
+          "payment_id": 117,
+          "rental_id": 481,
+          "amount_kzt": "182500.00"
+        },
+        {
+          "payment_id": 188,
+          "rental_id": 484,
+          "amount_kzt": "170500.00"
+        },
+        {
+          "payment_id": 202,
+          "rental_id": 494,
+          "amount_kzt": "170500.00"
+        },
+        {
+          "payment_id": 79,
+          "rental_id": 487,
+          "amount_kzt": "167500.00"
+        },
+        {
+          "payment_id": 344,
+          "rental_id": 497,
+          "amount_kzt": "167500.00"
+        },
+        {
+          "payment_id": 409,
+          "rental_id": 490,
+          "amount_kzt": "128500.00"
+        },
+        {
+          "payment_id": 125,
+          "rental_id": 483,
+          "amount_kzt": "128500.00"
+        },
+        {
+          "payment_id": 281,
+          "rental_id": 493,
+          "amount_kzt": "128500.00"
+        },
+        {
+          "payment_id": 286,
+          "rental_id": 500,
+          "amount_kzt": "128500.00"
+        },
+        {
+          "payment_id": 257,
+          "rental_id": 486,
+          "amount_kzt": "122500.00"
+        },
+        {
+          "payment_id": 111,
+          "rental_id": 496,
+          "amount_kzt": "122500.00"
+        },
+        {
+          "payment_id": 284,
+          "rental_id": 482,
+          "amount_kzt": "92500.00"
+        },
+        {
+          "payment_id": 470,
+          "rental_id": 492,
+          "amount_kzt": "92500.00"
+        },
+        {
+          "payment_id": 240,
+          "rental_id": 495,
+          "amount_kzt": "83500.00"
+        },
+        {
+          "payment_id": 114,
+          "rental_id": 485,
+          "amount_kzt": "83500.00"
+        }
+      ]
+    },
+    {
+      "statement": 6,
+      "fields": [
+        "repair_id",
+        "car_id",
+        "cost_kzt"
+      ],
+      "rows": []
+    },
+    {
+      "statement": 7,
+      "fields": [
+        "fine_id",
+        "rental_id",
+        "amount_kzt"
+      ],
+      "rows": [
+        {
+          "fine_id": 45,
+          "rental_id": 45,
+          "amount_kzt": "5000.00"
+        },
+        {
+          "fine_id": 41,
+          "rental_id": 41,
+          "amount_kzt": "7500.00"
+        },
+        {
+          "fine_id": 35,
+          "rental_id": 35,
+          "amount_kzt": "5000.00"
+        },
+        {
+          "fine_id": 37,
+          "rental_id": 37,
+          "amount_kzt": "10000.00"
+        },
+        {
+          "fine_id": 31,
+          "rental_id": 31,
+          "amount_kzt": "7500.00"
+        },
+        {
+          "fine_id": 33,
+          "rental_id": 33,
+          "amount_kzt": "12500.00"
+        },
+        {
+          "fine_id": 40,
+          "rental_id": 40,
+          "amount_kzt": "5000.00"
+        },
+        {
+          "fine_id": 42,
+          "rental_id": 42,
+          "amount_kzt": "10000.00"
+        },
+        {
+          "fine_id": 36,
+          "rental_id": 36,
+          "amount_kzt": "7500.00"
+        },
+        {
+          "fine_id": 38,
+          "rental_id": 38,
+          "amount_kzt": "12500.00"
+        },
+        {
+          "fine_id": 43,
+          "rental_id": 43,
+          "amount_kzt": "12500.00"
+        },
+        {
+          "fine_id": 32,
+          "rental_id": 32,
+          "amount_kzt": "10000.00"
+        },
+        {
+          "fine_id": 34,
+          "rental_id": 34,
+          "amount_kzt": "15000.00"
+        },
+        {
+          "fine_id": 39,
+          "rental_id": 39,
+          "amount_kzt": "15000.00"
+        },
+        {
+          "fine_id": 44,
+          "rental_id": 44,
+          "amount_kzt": "15000.00"
+        }
+      ]
+    },
+    {
+      "statement": 8,
+      "fields": [
+        "insurance_id",
+        "policy_number",
+        "coverage_end"
+      ],
+      "rows": []
+    }
+  ],
+  "queries/03_aggregation.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "rental_count",
+        "rate_sum_kzt",
+        "avg_rate_kzt",
+        "min_rate_kzt",
+        "max_rate_kzt"
+      ],
+      "rows": [
+        {
+          "rental_count": 520,
+          "rate_sum_kzt": "16236000.00",
+          "avg_rate_kzt": "31223.08",
+          "min_rate_kzt": "18000.00",
+          "max_rate_kzt": "45000.00"
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "month",
+        "rentals"
+      ],
+      "rows": [
+        {
+          "month": "2025-01-01T00:00:00.000Z",
+          "rentals": 144
+        },
+        {
+          "month": "2025-02-01T00:00:00.000Z",
+          "rentals": 72
+        },
+        {
+          "month": "2025-03-01T00:00:00.000Z",
+          "rentals": 144
+        },
+        {
+          "month": "2025-04-01T00:00:00.000Z",
+          "rentals": 72
+        },
+        {
+          "month": "2025-05-01T00:00:00.000Z",
+          "rentals": 88
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "branch_id",
+        "cars",
+        "avg_mileage"
+      ],
+      "rows": [
+        {
+          "branch_id": 1,
+          "cars": 6,
+          "avg_mileage": "36350.0"
+        },
+        {
+          "branch_id": 2,
+          "cars": 6,
+          "avg_mileage": "37200.0"
+        },
+        {
+          "branch_id": 3,
+          "cars": 6,
+          "avg_mileage": "38050.0"
+        },
+        {
+          "branch_id": 4,
+          "cars": 6,
+          "avg_mileage": "38900.0"
+        },
+        {
+          "branch_id": 5,
+          "cars": 6,
+          "avg_mileage": "39750.0"
+        },
+        {
+          "branch_id": 6,
+          "cars": 6,
+          "avg_mileage": "40600.0"
+        },
+        {
+          "branch_id": 7,
+          "cars": 6,
+          "avg_mileage": "41450.0"
+        },
+        {
+          "branch_id": 8,
+          "cars": 6,
+          "avg_mileage": "42300.0"
+        },
+        {
+          "branch_id": 9,
+          "cars": 6,
+          "avg_mileage": "43150.0"
+        },
+        {
+          "branch_id": 10,
+          "cars": 6,
+          "avg_mileage": "44000.0"
+        },
+        {
+          "branch_id": 11,
+          "cars": 6,
+          "avg_mileage": "44850.0"
+        },
+        {
+          "branch_id": 12,
+          "cars": 6,
+          "avg_mileage": "45700.0"
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "method",
+        "payments",
+        "collected_kzt"
+      ],
+      "rows": [
+        {
+          "method": "transfer",
+          "payments": 160,
+          "collected_kzt": "25982000.00"
+        },
+        {
+          "method": "cash",
+          "payments": 160,
+          "collected_kzt": "25538000.00"
+        },
+        {
+          "method": "card",
+          "payments": 160,
+          "collected_kzt": "25154000.00"
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "fields": [
+        "service_type",
+        "services",
+        "cost_kzt"
+      ],
+      "rows": [
+        {
+          "service_type": "brakes",
+          "services": 22,
+          "cost_kzt": "594000.00"
+        },
+        {
+          "service_type": "tires",
+          "services": 23,
+          "cost_kzt": "483000.00"
+        },
+        {
+          "service_type": "oil",
+          "services": 23,
+          "cost_kzt": "345000.00"
+        },
+        {
+          "service_type": "inspection",
+          "services": 22,
+          "cost_kzt": "198000.00"
+        }
+      ]
+    },
+    {
+      "statement": 6,
+      "fields": [
+        "severity",
+        "incidents",
+        "avg_cost_kzt"
+      ],
+      "rows": [
+        {
+          "severity": "minor",
+          "incidents": 60,
+          "avg_cost_kzt": "36500.00"
+        },
+        {
+          "severity": "major",
+          "incidents": 10,
+          "avg_cost_kzt": "12000.00"
+        }
+      ]
+    },
+    {
+      "statement": 7,
+      "fields": [
+        "customer_id",
+        "completed_rentals"
+      ],
+      "rows": [
+        {
+          "customer_id": 1,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 2,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 3,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 4,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 5,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 6,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 7,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 8,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 9,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 10,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 11,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 12,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 13,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 14,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 15,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 16,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 17,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 18,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 19,
+          "completed_rentals": 3
+        },
+        {
+          "customer_id": 20,
+          "completed_rentals": 3
+        }
+      ]
+    }
+  ],
+  "queries/04_joins.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "rental_id",
+        "full_name",
+        "plate_number",
+        "model_name"
+      ],
+      "rows": [
+        {
+          "rental_id": 1,
+          "full_name": "Aigerim Sadykov 1",
+          "plate_number": "001ABC01",
+          "model_name": "Corolla"
+        },
+        {
+          "rental_id": 2,
+          "full_name": "Dias Sadykov 2",
+          "plate_number": "002ABC02",
+          "model_name": "Camry"
+        },
+        {
+          "rental_id": 3,
+          "full_name": "Merei Sadykov 3",
+          "plate_number": "003ABC03",
+          "model_name": "RAV4"
+        },
+        {
+          "rental_id": 4,
+          "full_name": "Aruzhan Sadykov 4",
+          "plate_number": "004ABC04",
+          "model_name": "Accent"
+        },
+        {
+          "rental_id": 5,
+          "full_name": "Nursultan Sadykov 5",
+          "plate_number": "005ABC05",
+          "model_name": "Elantra"
+        },
+        {
+          "rental_id": 6,
+          "full_name": "Dana Sadykov 6",
+          "plate_number": "006ABC06",
+          "model_name": "Tucson"
+        },
+        {
+          "rental_id": 7,
+          "full_name": "Alikhan Sadykov 7",
+          "plate_number": "007ABC07",
+          "model_name": "Rio"
+        },
+        {
+          "rental_id": 8,
+          "full_name": "Madina Sadykov 8",
+          "plate_number": "008ABC08",
+          "model_name": "Cerato"
+        },
+        {
+          "rental_id": 9,
+          "full_name": "Erlan Sadykov 9",
+          "plate_number": "009ABC09",
+          "model_name": "Sportage"
+        },
+        {
+          "rental_id": 10,
+          "full_name": "Asel Sadykov 10",
+          "plate_number": "010ABC10",
+          "model_name": "Cobalt"
+        },
+        {
+          "rental_id": 11,
+          "full_name": "Aigerim Bekov 11",
+          "plate_number": "011ABC11",
+          "model_name": "Onix"
+        },
+        {
+          "rental_id": 12,
+          "full_name": "Dias Bekov 12",
+          "plate_number": "012ABC12",
+          "model_name": "Tracker"
+        },
+        {
+          "rental_id": 13,
+          "full_name": "Merei Bekov 13",
+          "plate_number": "013ABC01",
+          "model_name": "Polo"
+        },
+        {
+          "rental_id": 14,
+          "full_name": "Aruzhan Bekov 14",
+          "plate_number": "014ABC02",
+          "model_name": "Jetta"
+        },
+        {
+          "rental_id": 15,
+          "full_name": "Nursultan Bekov 15",
+          "plate_number": "015ABC03",
+          "model_name": "Tiguan"
+        },
+        {
+          "rental_id": 16,
+          "full_name": "Dana Bekov 16",
+          "plate_number": "016ABC04",
+          "model_name": "Almera"
+        },
+        {
+          "rental_id": 17,
+          "full_name": "Alikhan Bekov 17",
+          "plate_number": "017ABC05",
+          "model_name": "Qashqai"
+        },
+        {
+          "rental_id": 18,
+          "full_name": "Madina Bekov 18",
+          "plate_number": "018ABC06",
+          "model_name": "X-Trail"
+        },
+        {
+          "rental_id": 19,
+          "full_name": "Erlan Bekov 19",
+          "plate_number": "019ABC07",
+          "model_name": "Logan"
+        },
+        {
+          "rental_id": 20,
+          "full_name": "Asel Bekov 20",
+          "plate_number": "020ABC08",
+          "model_name": "Duster"
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "car_id",
+        "plate_number",
+        "repair_count"
+      ],
+      "rows": [
+        {
+          "car_id": 1,
+          "plate_number": "001ABC01",
+          "repair_count": 1
+        },
+        {
+          "car_id": 2,
+          "plate_number": "002ABC02",
+          "repair_count": 1
+        },
+        {
+          "car_id": 3,
+          "plate_number": "003ABC03",
+          "repair_count": 1
+        },
+        {
+          "car_id": 4,
+          "plate_number": "004ABC04",
+          "repair_count": 1
+        },
+        {
+          "car_id": 5,
+          "plate_number": "005ABC05",
+          "repair_count": 1
+        },
+        {
+          "car_id": 6,
+          "plate_number": "006ABC06",
+          "repair_count": 1
+        },
+        {
+          "car_id": 7,
+          "plate_number": "007ABC07",
+          "repair_count": 1
+        },
+        {
+          "car_id": 8,
+          "plate_number": "008ABC08",
+          "repair_count": 1
+        },
+        {
+          "car_id": 9,
+          "plate_number": "009ABC09",
+          "repair_count": 1
+        },
+        {
+          "car_id": 10,
+          "plate_number": "010ABC10",
+          "repair_count": 1
+        },
+        {
+          "car_id": 11,
+          "plate_number": "011ABC11",
+          "repair_count": 1
+        },
+        {
+          "car_id": 12,
+          "plate_number": "012ABC12",
+          "repair_count": 1
+        },
+        {
+          "car_id": 13,
+          "plate_number": "013ABC01",
+          "repair_count": 1
+        },
+        {
+          "car_id": 14,
+          "plate_number": "014ABC02",
+          "repair_count": 1
+        },
+        {
+          "car_id": 15,
+          "plate_number": "015ABC03",
+          "repair_count": 1
+        },
+        {
+          "car_id": 16,
+          "plate_number": "016ABC04",
+          "repair_count": 1
+        },
+        {
+          "car_id": 17,
+          "plate_number": "017ABC05",
+          "repair_count": 1
+        },
+        {
+          "car_id": 18,
+          "plate_number": "018ABC06",
+          "repair_count": 1
+        },
+        {
+          "car_id": 19,
+          "plate_number": "019ABC07",
+          "repair_count": 1
+        },
+        {
+          "car_id": 20,
+          "plate_number": "020ABC08",
+          "repair_count": 1
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "branch_id",
+        "city",
+        "cars"
+      ],
+      "rows": [
+        {
+          "branch_id": 1,
+          "city": "Almaty",
+          "cars": 6
+        },
+        {
+          "branch_id": 2,
+          "city": "Astana",
+          "cars": 6
+        },
+        {
+          "branch_id": 3,
+          "city": "Shymkent",
+          "cars": 6
+        },
+        {
+          "branch_id": 4,
+          "city": "Karaganda",
+          "cars": 6
+        },
+        {
+          "branch_id": 5,
+          "city": "Aktobe",
+          "cars": 6
+        },
+        {
+          "branch_id": 6,
+          "city": "Atyrau",
+          "cars": 6
+        },
+        {
+          "branch_id": 7,
+          "city": "Taraz",
+          "cars": 6
+        },
+        {
+          "branch_id": 8,
+          "city": "Pavlodar",
+          "cars": 6
+        },
+        {
+          "branch_id": 9,
+          "city": "Kostanay",
+          "cars": 6
+        },
+        {
+          "branch_id": 10,
+          "city": "Kyzylorda",
+          "cars": 6
+        },
+        {
+          "branch_id": 11,
+          "city": "Oskemen",
+          "cars": 6
+        },
+        {
+          "branch_id": 12,
+          "city": "Aktau",
+          "cars": 6
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "rental_id",
+        "rental_status",
+        "payment_status"
+      ],
+      "rows": [
+        {
+          "rental_id": 501,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 502,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 503,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 504,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 505,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 506,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 507,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 508,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 509,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 510,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 511,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 512,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 513,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 514,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 515,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 516,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 517,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 518,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 519,
+          "rental_status": "completed",
+          "payment_status": null
+        },
+        {
+          "rental_id": 520,
+          "rental_status": "completed",
+          "payment_status": null
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "fields": [
+        "city",
+        "full_name",
+        "assigned_rentals"
+      ],
+      "rows": [
+        {
+          "city": "Kostanay",
+          "full_name": "Employee 34",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Taraz",
+          "full_name": "Employee 26",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Aktobe",
+          "full_name": "Employee 18",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Aktau",
+          "full_name": "Employee 46",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Shymkent",
+          "full_name": "Employee 10",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Pavlodar",
+          "full_name": "Employee 30",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Kyzylorda",
+          "full_name": "Employee 38",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Karaganda",
+          "full_name": "Employee 14",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Oskemen",
+          "full_name": "Employee 42",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Almaty",
+          "full_name": "Employee 02",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Atyrau",
+          "full_name": "Employee 22",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Astana",
+          "full_name": "Employee 06",
+          "assigned_rentals": 50
+        },
+        {
+          "city": "Kyzylorda",
+          "full_name": "Employee 40",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Shymkent",
+          "full_name": "Employee 12",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Almaty",
+          "full_name": "Employee 04",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Karaganda",
+          "full_name": "Employee 16",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Aktau",
+          "full_name": "Employee 48",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Astana",
+          "full_name": "Employee 08",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Oskemen",
+          "full_name": "Employee 44",
+          "assigned_rentals": 10
+        },
+        {
+          "city": "Atyrau",
+          "full_name": "Employee 24",
+          "assigned_rentals": 10
+        }
+      ]
+    },
+    {
+      "statement": 6,
+      "fields": [
+        "policy_number",
+        "rental_id",
+        "plate_number",
+        "premium_kzt"
+      ],
+      "rows": [
+        {
+          "policy_number": "POL-KZ-000001",
+          "rental_id": 1,
+          "plate_number": "001ABC01",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000002",
+          "rental_id": 2,
+          "plate_number": "002ABC02",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000003",
+          "rental_id": 3,
+          "plate_number": "003ABC03",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000004",
+          "rental_id": 4,
+          "plate_number": "004ABC04",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000005",
+          "rental_id": 5,
+          "plate_number": "005ABC05",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000006",
+          "rental_id": 6,
+          "plate_number": "006ABC06",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000007",
+          "rental_id": 7,
+          "plate_number": "007ABC07",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000008",
+          "rental_id": 8,
+          "plate_number": "008ABC08",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000009",
+          "rental_id": 9,
+          "plate_number": "009ABC09",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000010",
+          "rental_id": 10,
+          "plate_number": "010ABC10",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000011",
+          "rental_id": 11,
+          "plate_number": "011ABC11",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000012",
+          "rental_id": 12,
+          "plate_number": "012ABC12",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000013",
+          "rental_id": 13,
+          "plate_number": "013ABC01",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000014",
+          "rental_id": 14,
+          "plate_number": "014ABC02",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000015",
+          "rental_id": 15,
+          "plate_number": "015ABC03",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000016",
+          "rental_id": 16,
+          "plate_number": "016ABC04",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000017",
+          "rental_id": 17,
+          "plate_number": "017ABC05",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000018",
+          "rental_id": 18,
+          "plate_number": "018ABC06",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000019",
+          "rental_id": 19,
+          "plate_number": "019ABC07",
+          "premium_kzt": "3500.00"
+        },
+        {
+          "policy_number": "POL-KZ-000020",
+          "rental_id": 20,
+          "plate_number": "020ABC08",
+          "premium_kzt": "3500.00"
+        }
+      ]
+    },
+    {
+      "statement": 7,
+      "fields": [
+        "repair_id",
+        "plate_number",
+        "inspector",
+        "cost_kzt"
+      ],
+      "rows": [
+        {
+          "repair_id": 1,
+          "plate_number": "001ABC01",
+          "inspector": "Employee 04",
+          "cost_kzt": "19000.00"
+        },
+        {
+          "repair_id": 2,
+          "plate_number": "002ABC02",
+          "inspector": "Employee 08",
+          "cost_kzt": "26000.00"
+        },
+        {
+          "repair_id": 3,
+          "plate_number": "003ABC03",
+          "inspector": "Employee 12",
+          "cost_kzt": "33000.00"
+        },
+        {
+          "repair_id": 4,
+          "plate_number": "004ABC04",
+          "inspector": "Employee 16",
+          "cost_kzt": "40000.00"
+        },
+        {
+          "repair_id": 5,
+          "plate_number": "005ABC05",
+          "inspector": "Employee 20",
+          "cost_kzt": "47000.00"
+        },
+        {
+          "repair_id": 6,
+          "plate_number": "006ABC06",
+          "inspector": "Employee 24",
+          "cost_kzt": "54000.00"
+        },
+        {
+          "repair_id": 7,
+          "plate_number": "007ABC07",
+          "inspector": "Employee 28",
+          "cost_kzt": "12000.00"
+        },
+        {
+          "repair_id": 8,
+          "plate_number": "008ABC08",
+          "inspector": "Employee 32",
+          "cost_kzt": "19000.00"
+        },
+        {
+          "repair_id": 9,
+          "plate_number": "009ABC09",
+          "inspector": "Employee 36",
+          "cost_kzt": "26000.00"
+        },
+        {
+          "repair_id": 10,
+          "plate_number": "010ABC10",
+          "inspector": "Employee 40",
+          "cost_kzt": "33000.00"
+        },
+        {
+          "repair_id": 11,
+          "plate_number": "011ABC11",
+          "inspector": "Employee 44",
+          "cost_kzt": "40000.00"
+        },
+        {
+          "repair_id": 12,
+          "plate_number": "012ABC12",
+          "inspector": "Employee 48",
+          "cost_kzt": "47000.00"
+        },
+        {
+          "repair_id": 13,
+          "plate_number": "013ABC01",
+          "inspector": "Employee 04",
+          "cost_kzt": "54000.00"
+        },
+        {
+          "repair_id": 14,
+          "plate_number": "014ABC02",
+          "inspector": "Employee 08",
+          "cost_kzt": "12000.00"
+        },
+        {
+          "repair_id": 15,
+          "plate_number": "015ABC03",
+          "inspector": "Employee 12",
+          "cost_kzt": "19000.00"
+        },
+        {
+          "repair_id": 16,
+          "plate_number": "016ABC04",
+          "inspector": "Employee 16",
+          "cost_kzt": "26000.00"
+        },
+        {
+          "repair_id": 17,
+          "plate_number": "017ABC05",
+          "inspector": "Employee 20",
+          "cost_kzt": "33000.00"
+        },
+        {
+          "repair_id": 18,
+          "plate_number": "018ABC06",
+          "inspector": "Employee 24",
+          "cost_kzt": "40000.00"
+        },
+        {
+          "repair_id": 19,
+          "plate_number": "019ABC07",
+          "inspector": "Employee 28",
+          "cost_kzt": "47000.00"
+        },
+        {
+          "repair_id": 20,
+          "plate_number": "020ABC08",
+          "inspector": "Employee 32",
+          "cost_kzt": "54000.00"
+        }
+      ]
+    },
+    {
+      "statement": 8,
+      "fields": [
+        "category_name",
+        "brand_name",
+        "model_name",
+        "fleet_size"
+      ],
+      "rows": [
+        {
+          "category_name": "Economy",
+          "brand_name": "Hyundai",
+          "model_name": "Accent",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Standard",
+          "brand_name": "Toyota",
+          "model_name": "Camry",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Standard",
+          "brand_name": "Kia",
+          "model_name": "Cerato",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Economy",
+          "brand_name": "Chevrolet",
+          "model_name": "Cobalt",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Compact",
+          "brand_name": "Toyota",
+          "model_name": "Corolla",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Compact",
+          "brand_name": "Hyundai",
+          "model_name": "Elantra",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Compact",
+          "brand_name": "Chevrolet",
+          "model_name": "Onix",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "SUV",
+          "brand_name": "Toyota",
+          "model_name": "RAV4",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Economy",
+          "brand_name": "Kia",
+          "model_name": "Rio",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "SUV",
+          "brand_name": "Kia",
+          "model_name": "Sportage",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Crossover",
+          "brand_name": "Chevrolet",
+          "model_name": "Tracker",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Crossover",
+          "brand_name": "Hyundai",
+          "model_name": "Tucson",
+          "fleet_size": 3
+        },
+        {
+          "category_name": "Business",
+          "brand_name": "BMW",
+          "model_name": "320i",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Economy",
+          "brand_name": "Nissan",
+          "model_name": "Almera",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Crossover",
+          "brand_name": "Renault",
+          "model_name": "Arkana",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Business",
+          "brand_name": "Mercedes-Benz",
+          "model_name": "C200",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Crossover",
+          "brand_name": "Changan",
+          "model_name": "CS35",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "SUV",
+          "brand_name": "Renault",
+          "model_name": "Duster",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Premium",
+          "brand_name": "Lexus",
+          "model_name": "ES250",
+          "fleet_size": 2
+        },
+        {
+          "category_name": "Premium",
+          "brand_name": "Mercedes-Benz",
+          "model_name": "GLC",
+          "fleet_size": 2
+        }
+      ]
+    }
+  ],
+  "queries/05_case_update_delete.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "rental_id",
+        "duration_segment"
+      ],
+      "rows": [
+        {
+          "rental_id": 1,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 2,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 3,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 4,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 5,
+          "duration_segment": "short"
+        },
+        {
+          "rental_id": 6,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 7,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 8,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 9,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 10,
+          "duration_segment": "short"
+        },
+        {
+          "rental_id": 11,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 12,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 13,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 14,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 15,
+          "duration_segment": "short"
+        },
+        {
+          "rental_id": 16,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 17,
+          "duration_segment": "medium"
+        },
+        {
+          "rental_id": 18,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 19,
+          "duration_segment": "long"
+        },
+        {
+          "rental_id": 20,
+          "duration_segment": "short"
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "customer_id",
+        "segment"
+      ],
+      "rows": [
+        {
+          "customer_id": 1,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 2,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 3,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 4,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 5,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 6,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 7,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 8,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 9,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 10,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 11,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 12,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 13,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 14,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 15,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 16,
+          "segment": "regular"
+        },
+        {
+          "customer_id": 17,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 18,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 19,
+          "segment": "VIP"
+        },
+        {
+          "customer_id": 20,
+          "segment": "regular"
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "car_id",
+        "service_priority"
+      ],
+      "rows": [
+        {
+          "car_id": 1,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 2,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 3,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 4,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 5,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 6,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 7,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 8,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 9,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 10,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 11,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 12,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 13,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 14,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 15,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 16,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 17,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 18,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 19,
+          "service_priority": "overdue"
+        },
+        {
+          "car_id": 20,
+          "service_priority": "overdue"
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "rental_id",
+        "collection_state"
+      ],
+      "rows": [
+        {
+          "rental_id": 1,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 2,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 3,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 4,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 5,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 6,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 7,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 8,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 9,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 10,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 11,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 12,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 13,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 14,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 15,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 16,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 17,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 18,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 19,
+          "collection_state": "collected"
+        },
+        {
+          "rental_id": 20,
+          "collection_state": "collected"
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 6,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 7,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 8,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 9,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 10,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 11,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 12,
+      "fields": [
+        "rental_id",
+        "status",
+        "daily_rate_kzt",
+        "audit_note"
+      ],
+      "rows": [
+        {
+          "rental_id": 1,
+          "status": "active",
+          "daily_rate_kzt": "21000.00",
+          "audit_note": "Handover confirmed"
+        },
+        {
+          "rental_id": 2,
+          "status": "completed",
+          "daily_rate_kzt": "25200.00",
+          "audit_note": ""
+        },
+        {
+          "rental_id": 3,
+          "status": "completed",
+          "daily_rate_kzt": "27000.00",
+          "audit_note": ""
+        },
+        {
+          "rental_id": 4,
+          "status": "completed",
+          "daily_rate_kzt": "30000.00",
+          "audit_note": ""
+        }
+      ]
+    },
+    {
+      "statement": 13,
+      "fields": [],
+      "rows": []
+    },
+    {
+      "statement": 14,
+      "fields": [],
+      "rows": []
+    }
+  ],
+  "queries/06_business_analysis.sql": [
+    {
+      "statement": 1,
+      "fields": [
+        "car_id",
+        "plate_number",
+        "idle_days",
+        "utilization_pct"
+      ],
+      "rows": [
+        {
+          "car_id": 6,
+          "plate_number": "006ABC06",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 11,
+          "plate_number": "011ABC11",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 16,
+          "plate_number": "016ABC04",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 21,
+          "plate_number": "021ABC09",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 26,
+          "plate_number": "026ABC02",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 31,
+          "plate_number": "031ABC07",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 36,
+          "plate_number": "036ABC12",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 41,
+          "plate_number": "041ABC05",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 46,
+          "plate_number": "046ABC10",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 51,
+          "plate_number": "051ABC03",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 56,
+          "plate_number": "056ABC08",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 61,
+          "plate_number": "061ABC01",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 66,
+          "plate_number": "066ABC06",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 71,
+          "plate_number": "071ABC11",
+          "idle_days": "143.0",
+          "utilization_pct": "21.0"
+        },
+        {
+          "car_id": 8,
+          "plate_number": "008ABC08",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        },
+        {
+          "car_id": 13,
+          "plate_number": "013ABC01",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        },
+        {
+          "car_id": 18,
+          "plate_number": "018ABC06",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        },
+        {
+          "car_id": 23,
+          "plate_number": "023ABC11",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        },
+        {
+          "car_id": 28,
+          "plate_number": "028ABC04",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        },
+        {
+          "car_id": 33,
+          "plate_number": "033ABC09",
+          "idle_days": "142.0",
+          "utilization_pct": "21.5"
+        }
+      ]
+    },
+    {
+      "statement": 2,
+      "fields": [
+        "brand_name",
+        "model_name",
+        "rentals",
+        "collected_kzt"
+      ],
+      "rows": [
+        {
+          "brand_name": "Kia",
+          "model_name": "Sportage",
+          "rentals": 25,
+          "collected_kzt": "4735000.00"
+        },
+        {
+          "brand_name": "Kia",
+          "model_name": "Cerato",
+          "rentals": 25,
+          "collected_kzt": "4213000.00"
+        },
+        {
+          "brand_name": "Kia",
+          "model_name": "Rio",
+          "rentals": 25,
+          "collected_kzt": "4111000.00"
+        },
+        {
+          "brand_name": "Hyundai",
+          "model_name": "Tucson",
+          "rentals": 25,
+          "collected_kzt": "3619000.00"
+        },
+        {
+          "brand_name": "Hyundai",
+          "model_name": "Accent",
+          "rentals": 25,
+          "collected_kzt": "3175000.00"
+        },
+        {
+          "brand_name": "Hyundai",
+          "model_name": "Elantra",
+          "rentals": 25,
+          "collected_kzt": "3157000.00"
+        },
+        {
+          "brand_name": "Renault",
+          "model_name": "Logan",
+          "rentals": 17,
+          "collected_kzt": "3095500.00"
+        },
+        {
+          "brand_name": "Lexus",
+          "model_name": "ES250",
+          "rentals": 16,
+          "collected_kzt": "3095500.00"
+        },
+        {
+          "brand_name": "Nissan",
+          "model_name": "Qashqai",
+          "rentals": 17,
+          "collected_kzt": "2925000.00"
+        },
+        {
+          "brand_name": "Nissan",
+          "model_name": "X-Trail",
+          "rentals": 17,
+          "collected_kzt": "2895000.00"
+        }
+      ]
+    },
+    {
+      "statement": 3,
+      "fields": [
+        "city",
+        "maintenance_kzt",
+        "repairs_kzt",
+        "total_kzt"
+      ],
+      "rows": [
+        {
+          "city": "Shymkent",
+          "maintenance_kzt": "216000.00",
+          "repairs_kzt": "184000.00",
+          "total_kzt": "400000.00"
+        },
+        {
+          "city": "Taraz",
+          "maintenance_kzt": "189000.00",
+          "repairs_kzt": "205000.00",
+          "total_kzt": "394000.00"
+        },
+        {
+          "city": "Atyrau",
+          "maintenance_kzt": "168000.00",
+          "repairs_kzt": "212000.00",
+          "total_kzt": "380000.00"
+        },
+        {
+          "city": "Astana",
+          "maintenance_kzt": "168000.00",
+          "repairs_kzt": "191000.00",
+          "total_kzt": "359000.00"
+        },
+        {
+          "city": "Oskemen",
+          "maintenance_kzt": "189000.00",
+          "repairs_kzt": "158000.00",
+          "total_kzt": "347000.00"
+        },
+        {
+          "city": "Aktobe",
+          "maintenance_kzt": "120000.00",
+          "repairs_kzt": "219000.00",
+          "total_kzt": "339000.00"
+        },
+        {
+          "city": "Kyzylorda",
+          "maintenance_kzt": "147000.00",
+          "repairs_kzt": "184000.00",
+          "total_kzt": "331000.00"
+        },
+        {
+          "city": "Almaty",
+          "maintenance_kzt": "120000.00",
+          "repairs_kzt": "198000.00",
+          "total_kzt": "318000.00"
+        },
+        {
+          "city": "Kostanay",
+          "maintenance_kzt": "105000.00",
+          "repairs_kzt": "191000.00",
+          "total_kzt": "296000.00"
+        },
+        {
+          "city": "Pavlodar",
+          "maintenance_kzt": "63000.00",
+          "repairs_kzt": "198000.00",
+          "total_kzt": "261000.00"
+        },
+        {
+          "city": "Aktau",
+          "maintenance_kzt": "63000.00",
+          "repairs_kzt": "193000.00",
+          "total_kzt": "256000.00"
+        },
+        {
+          "city": "Karaganda",
+          "maintenance_kzt": "72000.00",
+          "repairs_kzt": "177000.00",
+          "total_kzt": "249000.00"
+        }
+      ]
+    },
+    {
+      "statement": 4,
+      "fields": [
+        "month",
+        "collected_kzt"
+      ],
+      "rows": [
+        {
+          "month": "2025-01-01T00:00:00.000Z",
+          "collected_kzt": "23238000.00"
+        },
+        {
+          "month": "2025-02-01T00:00:00.000Z",
+          "collected_kzt": "11364000.00"
+        },
+        {
+          "month": "2025-03-01T00:00:00.000Z",
+          "collected_kzt": "21904500.00"
+        },
+        {
+          "month": "2025-04-01T00:00:00.000Z",
+          "collected_kzt": "12592500.00"
+        },
+        {
+          "month": "2025-05-01T00:00:00.000Z",
+          "collected_kzt": "7575000.00"
+        }
+      ]
+    },
+    {
+      "statement": 5,
+      "fields": [
+        "pending_payments",
+        "pending_kzt"
+      ],
+      "rows": [
+        {
+          "pending_payments": 20,
+          "pending_kzt": "3140000.00"
+        }
+      ]
+    },
+    {
+      "statement": 6,
+      "fields": [
+        "repair_cost_kzt",
+        "customer_charge_kzt",
+        "unrecovered_kzt"
+      ],
+      "rows": [
+        {
+          "repair_cost_kzt": "2310000.00",
+          "customer_charge_kzt": "230000.00",
+          "unrecovered_kzt": "2080000.00"
+        }
+      ]
+    },
+    {
+      "statement": 7,
+      "fields": [
+        "category_name",
+        "cars",
+        "completed_rental_days"
+      ],
+      "rows": [
+        {
+          "category_name": "Economy",
+          "cars": 15,
+          "completed_rental_days": "553.0"
+        },
+        {
+          "category_name": "Crossover",
+          "cars": 12,
+          "completed_rental_days": "433.0"
+        },
+        {
+          "category_name": "SUV",
+          "cars": 12,
+          "completed_rental_days": "428.0"
+        },
+        {
+          "category_name": "Compact",
+          "cars": 11,
+          "completed_rental_days": "396.0"
+        },
+        {
+          "category_name": "Standard",
+          "cars": 10,
+          "completed_rental_days": "368.0"
+        },
+        {
+          "category_name": "Premium",
+          "cars": 6,
+          "completed_rental_days": "210.0"
+        },
+        {
+          "category_name": "Business",
+          "cars": 4,
+          "completed_rental_days": "140.0"
+        },
+        {
+          "category_name": "Minivan",
+          "cars": 2,
+          "completed_rental_days": "72.0"
+        }
+      ]
+    },
+    {
+      "statement": 8,
+      "fields": [
+        "cross_branch_returns"
+      ],
+      "rows": [
+        {
+          "cross_branch_returns": 52
+        }
+      ]
+    },
+    {
+      "statement": 9,
+      "fields": [
+        "completed_rentals",
+        "insured_rentals",
+        "policy_rate_pct"
+      ],
+      "rows": [
+        {
+          "completed_rentals": 520,
+          "insured_rentals": 120,
+          "policy_rate_pct": "23.1"
+        }
+      ]
+    },
+    {
+      "statement": 10,
+      "fields": [
+        "unpaid_fines",
+        "unpaid_kzt"
+      ],
+      "rows": [
+        {
+          "unpaid_fines": 15,
+          "unpaid_kzt": "150000.00"
+        }
+      ]
+    }
+  ]
+}

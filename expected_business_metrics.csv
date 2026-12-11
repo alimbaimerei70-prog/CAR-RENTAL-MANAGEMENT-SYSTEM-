@@ -1,0 +1,19 @@
+metric,expected_value,unit,provenance
+customers,180,count,Calculated from deterministic seed formulas; not PostgreSQL output
+cars,72,count,Calculated from deterministic seed formulas; not PostgreSQL output
+rentals,600,count,Calculated from deterministic seed formulas; not PostgreSQL output
+completed_rentals,520,count,Calculated from deterministic seed formulas; not PostgreSQL output
+paid_payments,480,count,Calculated from deterministic seed formulas; not PostgreSQL output
+collected_revenue,76674000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+pending_balance,3140000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+booked_days,2900,days,Calculated from deterministic seed formulas; not PostgreSQL output
+fleet_days,13032,days,Calculated from deterministic seed formulas; not PostgreSQL output
+utilization,22.25,percent,Calculated from deterministic seed formulas; not PostgreSQL output
+maintenance_cost,1620000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+repair_cost,2310000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+unrecovered_repairs,2080000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+unpaid_fines,150000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
+insured_completed_rentals,120,count,Calculated from deterministic seed formulas; not PostgreSQL output
+cross_branch_returns,52,count,Calculated from deterministic seed formulas; not PostgreSQL output
+top_collected_model,Sportage,model,Calculated from deterministic seed formulas; not PostgreSQL output
+top_model_collected,4735000,KZT,Calculated from deterministic seed formulas; not PostgreSQL output
